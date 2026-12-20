@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Tuba Concert</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<header id="top">
+  <div><div id="mv"></div><div id="prog"></div></div>
+  <div id="score">0</div>
+  <button id="pause" aria-label="Pause">❚❚</button>
+</header>
+<div id="combo"></div>
+<div id="fx"></div>
+<section id="dock">
+  <div class="row"><h2 id="note">…</h2><button id="ref">🔊 Listen to reference</button></div>
+  <div id="meter"><div id="win"></div><input type="range" id="sl" min="-50" max="50" value="0"></div>
+  <div id="lock"><i id="lk"></i></div>
+  <p id="hint"></p>
+  <div class="row" id="ctrl">
+    <div id="valves"><button id="v0">1</button><button id="v1">2</button><button id="v2">3</button></div>
+    <button id="act">Buzz</button>
+  </div>
+</section>
+<div id="ov"><h1 id="ovt">Tuba Concert</h1><p id="ovp">Keys 1 2 3 (or J K L) press the valves. Space plays. Arrow keys slide the pitch while tuning. In the performance, play each bass note on the beat with the orchestra.</p><button id="go">Start Concert</button></div>
+<script type="module" src="game.js"></script>
+</body>
+</html>
